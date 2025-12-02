@@ -1,0 +1,80 @@
+body {
+    background-color: #09243F;
+    color: white;
+    font-family: "Lexend", sans-serif;
+}
+
+header {
+    background-color: #0E3358;
+    color: #E53935;
+    display: flex;
+}
+
+.paginaNaam {
+    color: #E53935;
+    text-align: center;
+}
+
+nav{
+    display:flex;
+    flex-direction: row;
+    gap: 1vw;
+    justify-content: space-around;
+}
+
+.img {
+    width: 100px;
+    padding-right: 20px;
+}
+
+nav > a {
+display: flex;
+font-weight: bold;
+font-size: 30px;
+text-align: center;
+color: #E53935;
+background-color: #09243F;
+padding: 30px 15px;
+margin-bottom: 30px;
+margin-top: 30px;
+cursor: pointer;
+}
+
+.extra > input {
+    display: flex;
+}
+
+.extra > a {
+    display: flex;
+    float: right;
+}
+
+.artikelReview {
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.artikelReview > img {
+    float: left;
+    width: 30%;
+    justify-content: space-between;
+}
+
+.reviewTitel {
+    padding-top: 30px;
+    margin-left: 500px;
+}
+
+.merch {
+    display: flex;
+}
+
+.merchAfbeelding {
+    width: 20%;
+}
+
+.naamPrijs {
+    display: flex;
+    justify-content: space-between;
+}
