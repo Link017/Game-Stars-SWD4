@@ -1,4 +1,169 @@
+body header {
+    background-color: #0A2540;
+    height: 15vh;
+    display: flex;
+}
+
+/* Logo gamestars */
+
+.guardium {
+    width: 7vw;
+}
+
+/* Nightmode icon */
+
+#nightmode {
+    border: solid;
+    margin-left: 175vh;
+    position: absolute;
+    width: 2.5rem;
+    margin-top: 75px;
+    background-color: #E53935;
+}
+
+/* Hamburger Menu */
+
+#hamburger {
+    border: solid;
+    margin-left: 175vh;
+    position: absolute;
+    width: 2.5rem;
+    margin-top: 25px;
+    background-color:#E53935 ;
+}
+
+/*Nav*/
+
+body header nav {
+    margin-top: 7.5vh;
+    margin-left: 25vw;    
+}
+
+body header nav a {
+    margin-left: 5vh;
+    font-size: 1.5rem;
+    text-decoration: none;
+    border: solid;
+    padding: 10px;
+    color: #E53935;
+}
+
+/*Gamestars name*/
+
+body header p{
+    color: white;
+    position: absolute;
+    margin-left: 10vw;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:xx-large;
+}
+
+/*color site*/
+
 body {
+    background-color: #103a63;
+    margin:0px;
+    padding: 0px;
+}
+
+/* article img & text */
+
+.MHW {
+    width: 60vw;
+    border: solid 1px;
+    margin-top: 3vh;
+    margin-left: 19%;
+    
+}
+
+body main article h2 {
+    display: flex;
+    color:white;
+    width: 7vw;
+    margin-left: 80vw;
+    margin-top: -60vh;
+}
+
+/* video*/
+#MHvideo {
+position: absolute;
+margin-left: 80vw;
+margin-top: -71vh;
+}
+
+/* Subgames under main article */
+
+#Ror2 {
+    width: 15vw;
+    height: 35vh;
+}
+#Satis {
+    width: 15vw;
+    height: 35vh;
+}   
+#CS2 {
+    width: 15vw;
+    height: 35vh;
+    margin-left: 4vw;
+    margin-top: 20vw;
+}
+
+#SDV {
+    width: 15vw;
+    height: 35vh;
+}
+#MHWorld {
+    width: 15vw;
+    height: 35vh;
+}
+
+#DMC {
+    width: 15vw;
+    height: 35vh;
+}
+
+/* Footer */
+
+body footer {
+    background-color: #0A2540;
+    position: relative;
+    height: 15vh;
+    text-align:center;
+    align-content: center;
+    
+    
+}
+
+body footer nav a{
+    font-size: 1.5rem;
+    text-decoration: none;
+    margin: 2vw;
+    color: #E53935;
+}
+
+
+
+/* contact page*/
+
+.guardium {
+    display: flex;
+    position: absolute;
+}
+
+.ContactInfo {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+    color: white;
+
+}
+
+.footy {
+    margin-top: 40vh;
+}
+
+/*max pagina's*/
+
+#maxBody {
     background-color: #09243F;
     color: white;
     font-family: "Lexend", sans-serif;
@@ -15,7 +180,7 @@ header {
     text-align: center;
 }
 
-nav{
+#MaxiNav {
     display:flex;
     flex-direction: row;
     gap: 1vw;
@@ -27,7 +192,7 @@ nav{
     padding-right: 20px;
 }
 
-nav > a {
+#MaxNav > a {
 display: flex;
 font-weight: bold;
 font-size: 30px;
